@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\0DEV\\ive\\HolaMundoBackend\\HolaMundoBackend.csproj": {}
+    "C:\\0DEV\\ive\\Ive\\HolaMundoBackend\\HolaMundoBackend.csproj": {}
   },
   "projects": {
-    "c:\\0DEV\\ive\\HolaMundoBackend\\HolaMundoBackend.csproj": {
+    "C:\\0DEV\\ive\\Ive\\HolaMundoBackend\\HolaMundoBackend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\0DEV\\ive\\HolaMundoBackend\\HolaMundoBackend.csproj",
+        "projectUniqueName": "C:\\0DEV\\ive\\Ive\\HolaMundoBackend\\HolaMundoBackend.csproj",
         "projectName": "HolaMundoBackend",
-        "projectPath": "c:\\0DEV\\ive\\HolaMundoBackend\\HolaMundoBackend.csproj",
+        "projectPath": "C:\\0DEV\\ive\\Ive\\HolaMundoBackend\\HolaMundoBackend.csproj",
         "packagesPath": "C:\\Users\\JoseLuisHernandezGut\\.nuget\\packages\\",
-        "outputPath": "c:\\0DEV\\ive\\HolaMundoBackend\\obj\\",
+        "outputPath": "C:\\0DEV\\ive\\Ive\\HolaMundoBackend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

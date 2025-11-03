@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HolaMundoBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38e6eb7f3c70359e6f263ed09f1ee4defa1ce6fc")]
 [assembly: System.Reflection.AssemblyProductAttribute("HolaMundoBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HolaMundoBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
